@@ -9,7 +9,7 @@
     "experienceLabel": "3 Years",
     "about": [
       "I'm a Java Full Stack Developer with 3 years of software experience: 2.5+ years at Virtual Galaxy Infotech plus a 6-month full-stack Java internship. I build, optimize and deploy enterprise web applications for banking and government clients using Java, Spring MVC/Spring Boot, JSP, React, Python/Django, Oracle and PostgreSQL.",
-      "My edge is AI-native engineering. I architected a Claude-driven development workflow with spec- and plan-driven builds, reviewed AI proposals and staged releases, and I use AI-assisted profiling to re-engineer slow SQL and stored procedures without changing business logic.",
+      "My edge is AI-native engineering. I architected a Claude-driven development workflow with spec- and plan-driven builds, reviewed AI proposals and staged releases, and I use AI-assisted profiling to re-engineer slow SQL and stored procedures without changing business logic. Outside work I designed and run a personal Python/FastAPI MCP server backend that gives Claude about 50 tools.",
       "I care about speed, security and maintainability. I own live production deployments for multiple HelpDesk CRM client instances and turn performance bottlenecks into measurable wins."
     ],
     "collaboration": "Open to remote full-stack, Java/Spring, Python/Django and AI-first engineering roles, as well as freelance and project-based work."
@@ -64,7 +64,24 @@
           ]
         }
       ],
-      "techStack": ["Java", "Spring MVC", "Spring Boot", "JSP", "JavaScript", "AJAX", "React.js", "Python", "Django", "Oracle", "PostgreSQL", "PL/SQL", "WildFly", "Docker", "Git", "Claude"]
+      "techStack": [
+        "Java",
+        "Spring MVC",
+        "Spring Boot",
+        "JSP",
+        "JavaScript",
+        "AJAX",
+        "React.js",
+        "Python",
+        "Django",
+        "Oracle",
+        "PostgreSQL",
+        "PL/SQL",
+        "WildFly",
+        "Docker",
+        "Git",
+        "Claude"
+      ]
     },
     {
       "role": "Full-Stack Java Intern",
@@ -75,7 +92,12 @@
       "responsibilities": [
         "Built backend and frontend features, including a dashboard and API integration, for an online course platform using Spring MVC, JSP and MySQL."
       ],
-      "techStack": ["Java", "Spring MVC", "JSP", "MySQL"]
+      "techStack": [
+        "Java",
+        "Spring MVC",
+        "JSP",
+        "MySQL"
+      ]
     },
     {
       "role": "Field Executive",
@@ -128,9 +150,16 @@
         }
       ],
       "highlights": [
-        "High-performance, animated UI with GSAP motion transitions balanced against load performance."
+        "High-performance, animated UI with GSAP motion transitions balanced against load performance.",
+        "Ran a multi-model sprint workflow: Claude plans each sprint and directs Codex and Antigravity on smaller sprints, cutting Claude token use while keeping quality consistent; Claude and developers review before merge. About 90% of development is Claude-driven."
       ],
-      "tech": ["Claude", "GitHub", "Docker", "GSAP", "Markdown Specs"]
+      "tech": [
+        "Claude",
+        "GitHub",
+        "Docker",
+        "GSAP",
+        "Markdown Specs"
+      ]
     },
     {
       "title": "HelpDesk CRM: Multi-Client Ticketing Platform",
@@ -170,7 +199,16 @@
         "Own end-to-end production deployment across all client environments on WildFly.",
         "Dashboard workloads made 5-6x faster through AI-assisted SQL optimization."
       ],
-      "tech": ["Java", "Spring MVC", "JSP", "Oracle", "PostgreSQL", "PL/SQL", "HighCharts", "WildFly"]
+      "tech": [
+        "Java",
+        "Spring MVC",
+        "JSP",
+        "Oracle",
+        "PostgreSQL",
+        "PL/SQL",
+        "HighCharts",
+        "WildFly"
+      ]
     },
     {
       "title": "AI Circular Summarization",
@@ -189,7 +227,12 @@
       "highlights": [
         "Shipped to production for banking clients as part of HelpDesk CRM."
       ],
-      "tech": ["Generative AI", "Prompt Engineering", "Java", "Spring MVC"]
+      "tech": [
+        "Generative AI",
+        "Prompt Engineering",
+        "Java",
+        "Spring MVC"
+      ]
     },
     {
       "title": "Procedure Performance Monitoring Portal",
@@ -208,7 +251,13 @@
       "highlights": [
         "Feeds the AI-assisted SQL optimization work that made dashboards 5-6x faster."
       ],
-      "tech": ["Java", "Spring MVC", "Oracle", "PostgreSQL", "PL/SQL"]
+      "tech": [
+        "Java",
+        "Spring MVC",
+        "Oracle",
+        "PostgreSQL",
+        "PL/SQL"
+      ]
     },
     {
       "title": "Human Resource Management System (HRMS)",
@@ -241,7 +290,17 @@
         "Worked across HR workflows with structured data handling and approval systems.",
         "Contributed to modernization using React.js and Django."
       ],
-      "tech": ["Java", "Spring MVC", "JSP", "JavaScript", "Oracle", "PL/SQL", "React.js", "Python", "Django"]
+      "tech": [
+        "Java",
+        "Spring MVC",
+        "JSP",
+        "JavaScript",
+        "Oracle",
+        "PL/SQL",
+        "React.js",
+        "Python",
+        "Django"
+      ]
     },
     {
       "title": "Employee Productivity System (EPS) - International Client",
@@ -253,7 +312,12 @@
         "Worked on enterprise-level requirements with a modular architecture.",
         "Contributed to backend development and workflow handling."
       ],
-      "tech": ["Java", "Spring MVC", "Oracle", "PL/SQL"]
+      "tech": [
+        "Java",
+        "Spring MVC",
+        "Oracle",
+        "PL/SQL"
+      ]
     },
     {
       "title": "Animal Husbandry Management System",
@@ -264,7 +328,35 @@
       "highlights": [
         "Owned the React UI and client-side logic on the Django-based project."
       ],
-      "tech": ["React.js", "Python", "Django"]
+      "tech": [
+        "React.js",
+        "Python",
+        "Django"
+      ]
+    },
+    {
+      "title": "MCP Tool Backend for Claude",
+      "category": "personal",
+      "type": "Personal Project · MCP Server",
+      "description": "An independent personal project (not employer work): a private, deployed MCP server that gives Claude about 50 tools for a market-analysis workflow. Built after an off-the-shelf MCP server could not do calculations or custom workflows. The backend does the computation and rule checks while Claude handles reasoning.",
+      "modules": [],
+      "highlights": [
+        "Deterministic server-side calculations: missing data returns null plus a warning, never invented values.",
+        "Compact server-side data fetch and ingestion uses far fewer tokens than pasting data into chat (own estimate).",
+        "OAuth 2.1 with PKCE and a second factor, scoped API keys, SSRF-safe fetcher, CSP nonces.",
+        "Per-call logging used to find and fix real production bugs; 380+ pytest tests.",
+        "Designed, briefed and reviewed by me with AI coding assistants doing much of the implementation; every merge approved by me."
+      ],
+      "tech": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Alembic",
+        "OAuth 2.1",
+        "pytest",
+        "MCP"
+      ]
     },
     {
       "title": "Personal Portfolio (this site)",
@@ -276,31 +368,159 @@
         "Content lives in one JSON file, so updates need no component changes.",
         "Responsive layout built with Material UI and Tailwind CSS."
       ],
-      "tech": ["React", "Vite", "Material UI", "Tailwind CSS", "GitHub Pages"],
+      "tech": [
+        "React",
+        "Vite",
+        "Material UI",
+        "Tailwind CSS",
+        "GitHub Pages"
+      ],
       "link": "https://github.com/prateekgehsaan/prateekgehsaan.github.io"
     }
   ],
   "skills": [
-    { "title": "Languages", "icon": "code", "items": ["Java", "JavaScript", "SQL", "PL/SQL", "Python", "HTML5", "CSS3"] },
-    { "title": "Frameworks & Libraries", "icon": "layout", "items": ["Spring Boot", "Spring MVC", "React.js", "Django", "Spring Security", "JPA", "JSP", "Servlets", "JSTL", "AJAX"] },
-    { "title": "AI & Automation", "icon": "sparkles", "items": ["Claude (AI-assisted development)", "Prompt Engineering", "Spec/Plan-Driven Development", "AI-Assisted Code Review", "AI-Assisted SQL Optimization", "Antigravity"] },
-    { "title": "Databases", "icon": "database", "items": ["Oracle Database", "PostgreSQL", "MySQL", "Stored Procedure Tuning", "Query Performance Analysis"] },
-    { "title": "UI & Visualization", "icon": "palette", "items": ["Bootstrap", "Tailwind CSS", "Material-UI", "GSAP", "HighCharts", "Responsive Design"] },
-    { "title": "Servers & DevOps", "icon": "server", "items": ["WildFly", "Tomcat", "Docker", "Caching Strategies", "Live Server Deployment"] },
-    { "title": "Tools", "icon": "wrench", "items": ["Git", "GitHub", "SVN", "Maven", "VS Code", "DBeaver", "PL/SQL Developer", "Postman", "JIRA"] },
-    { "title": "Practices", "icon": "check", "items": ["REST APIs / RESTful Design", "MVC Architecture", "Performance Optimization", "UAT Support", "Requirement Analysis"] }
+    {
+      "title": "Languages",
+      "icon": "code",
+      "items": [
+        "Java",
+        "JavaScript",
+        "SQL",
+        "PL/SQL",
+        "Python",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "title": "Frameworks & Libraries",
+      "icon": "layout",
+      "items": [
+        "Spring Boot",
+        "Spring MVC",
+        "React.js",
+        "Django",
+        "Spring Security",
+        "JPA",
+        "JSP",
+        "Servlets",
+        "JSTL",
+        "AJAX",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "AI & Automation",
+      "icon": "sparkles",
+      "items": [
+        "Claude (AI-assisted development)",
+        "Prompt Engineering",
+        "Spec/Plan-Driven Development",
+        "AI-Assisted Code Review",
+        "AI-Assisted SQL Optimization",
+        "Antigravity",
+        "MCP Server Development",
+        "Multi-Agent Coding Workflows (Claude, Codex)"
+      ]
+    },
+    {
+      "title": "Databases",
+      "icon": "database",
+      "items": [
+        "Oracle Database",
+        "PostgreSQL",
+        "MySQL",
+        "Stored Procedure Tuning",
+        "Query Performance Analysis"
+      ]
+    },
+    {
+      "title": "UI & Visualization",
+      "icon": "palette",
+      "items": [
+        "Bootstrap",
+        "Tailwind CSS",
+        "Material-UI",
+        "GSAP",
+        "HighCharts",
+        "Responsive Design"
+      ]
+    },
+    {
+      "title": "Servers & DevOps",
+      "icon": "server",
+      "items": [
+        "WildFly",
+        "Tomcat",
+        "Docker",
+        "Caching Strategies",
+        "Live Server Deployment"
+      ]
+    },
+    {
+      "title": "Tools",
+      "icon": "wrench",
+      "items": [
+        "Git",
+        "GitHub",
+        "SVN",
+        "Maven",
+        "VS Code",
+        "DBeaver",
+        "PL/SQL Developer",
+        "Postman",
+        "JIRA"
+      ]
+    },
+    {
+      "title": "Practices",
+      "icon": "check",
+      "items": [
+        "REST APIs / RESTful Design",
+        "MVC Architecture",
+        "Performance Optimization",
+        "UAT Support",
+        "Requirement Analysis"
+      ]
+    }
   ],
   "impact": [
-    { "value": "75%", "label": "Faster page loads", "detail": "20s to 5s on HelpDesk CRM" },
-    { "value": "50-200ms", "label": "Bulk submissions", "detail": "down from 2-3s via array-based procedures" },
-    { "value": "5-6x", "label": "Faster dashboards", "detail": "AI-assisted SQL optimization" },
-    { "value": "~70%", "label": "AI-assisted code", "detail": "delivered through AI agents I direct and review" }
+    {
+      "value": "75%",
+      "label": "Faster page loads",
+      "detail": "20s to 5s on HelpDesk CRM"
+    },
+    {
+      "value": "50-200ms",
+      "label": "Bulk submissions",
+      "detail": "down from 2-3s via array-based procedures"
+    },
+    {
+      "value": "5-6x",
+      "label": "Faster dashboards",
+      "detail": "AI-assisted SQL optimization"
+    },
+    {
+      "value": "~70%",
+      "label": "AI-assisted code",
+      "detail": "delivered through AI agents I direct and review"
+    }
   ],
   "education": [
-    { "degree": "Bachelor of Computer Applications (BCA)", "school": "Atal Bihari Vajpayee Vishwavidyalaya, Bilaspur", "years": "2018 - 2021" },
-    { "degree": "Class XII (CGBSE), Mathematics", "school": "Lokmanya Tilak High Sec. School, Raigarh", "years": "2017" }
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "school": "Atal Bihari Vajpayee Vishwavidyalaya, Bilaspur",
+      "years": "2018 - 2021"
+    },
+    {
+      "degree": "Class XII (CGBSE), Mathematics",
+      "school": "Lokmanya Tilak High Sec. School, Raigarh",
+      "years": "2017"
+    }
   ],
   "certifications": [
-    { "name": "Java Fullstack Development" }
+    {
+      "name": "Java Fullstack Development"
+    }
   ]
 }
